@@ -9,8 +9,8 @@ export const pageRegex = {
 	MakeChapterNumSvelte: (v: string) => `$1\n\tchapterNum="${v}"$2`,
 	SvelteAddPropertyAnchor: /(PerPage(?:\n\t\w+=.+)+)(\n\/>)/,
 
-	BackLinkSvx: /(?<=prevURL: ).*/,
-	MakeBackLinkSvx: (v: string) => `$1\nprevURL: ${v}$2`,
+	BackLinkSvx: /(?<=prevURL: ).*(?:[?]pos=end)?/,
+	MakeBackLinkSvx: (v: string) => `$1\nprevURL: ${v}?pos=end$2`,
 	NextLinkSvx: /(?<=nextURL: ).*/,
 	MakeNextLinkSvx: (v: string) => `$1\nnextURL: ${v}$2`,
 	TitleSvx: /(?<=chapterTitle: ).*/,

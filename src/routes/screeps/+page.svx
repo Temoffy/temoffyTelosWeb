@@ -3,7 +3,7 @@ layout: autochapter
 bookTitle: Collectanea
 chapterTitle: Screeps
 chapterNum: vi
-prevURL: /minecraft
+prevURL: /minecraft?pos=end
 nextURL:
 ---
 

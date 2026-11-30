@@ -3,6 +3,8 @@
 	import { onMount } from 'svelte';
 	import './AutoChapter.sass';
 
+	import { page } from '$app/state';
+
 	let { children, bookTitle, chapterTitle, prevURL, nextURL, chapterNum } = $props();
 
 	let spreadNum = $state(0);
@@ -27,6 +29,9 @@
 	onMount(() => {
 		gap = (parseFloat(getComputedStyle(pages)?.columnGap) * pages.offsetWidth) / 100;
 		pageWidth = pages.offsetWidth;
+
+		let pos = page.url.searchParams.get('pos');
+		if (pos && pos === 'end') spreadNum = getPageCount() - 1;
 
 		const observer = new ResizeObserver(() => {
 			// ONLY WORKS IF GAP DEFINED AS PERCENT!!

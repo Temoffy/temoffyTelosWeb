@@ -3,7 +3,7 @@ layout: autochapter
 bookTitle: Collectanea
 chapterTitle: Minecraft
 chapterNum: v
-prevURL: /early-rambles
+prevURL: /early-rambles?pos=end
 nextURL: /screeps
 ---
 

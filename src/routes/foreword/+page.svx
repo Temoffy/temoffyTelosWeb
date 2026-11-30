@@ -3,7 +3,7 @@ layout: autochapter
 bookTitle: Collectanea
 chapterTitle: Foreword
 chapterNum: iii
-prevURL: /frontmatter/contents
+prevURL: /frontmatter/contents?pos=end
 nextURL: /early-rambles
 ---
 
