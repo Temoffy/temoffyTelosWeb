@@ -1,6 +1,7 @@
 <script lang="ts">
 	import PageSpread from '$lib/PageSpread.svelte';
 	import { onMount } from 'svelte';
+	import { replaceState } from '$app/navigation';
 	import './AutoChapter.sass';
 
 	import { page } from '$app/state';
@@ -21,9 +22,22 @@
 
 	function next() {
 		if (spreadNum < getPageCount() - 1) spreadNum++;
+		syncUrl();
 	}
 	function prev() {
 		if (spreadNum > 0) spreadNum--;
+		syncUrl();
+	}
+
+	function syncUrl() {
+		const url = new URL(page.url);
+		if (spreadNum === 0) url.searchParams.delete('pos');
+		else {
+			let pos = String(Math.round((spreadNum / getPageCount()) * 100));
+			if (pos === '100') pos = 'end';
+			url.searchParams.set('pos', pos);
+		}
+		replaceState(url, page.state);
 	}
 
 	onMount(() => {
@@ -32,6 +46,8 @@
 
 		let pos = page.url.searchParams.get('pos');
 		if (pos && pos === 'end') spreadNum = getPageCount() - 1;
+		else if (pos && /^\d+$/.test(pos))
+			spreadNum = Math.round((Number(pos) / 100) * getPageCount());
 
 		const observer = new ResizeObserver(() => {
 			// ONLY WORKS IF GAP DEFINED AS PERCENT!!

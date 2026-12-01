@@ -17,9 +17,9 @@ in general.
 
 My bot is [public](https://github.com/Temoffy/screeps-typescript-starter) for
 ease of access, which I'm not worried about because there are much better bots
-to fork if someone's lazy and if someone finds an exploit in my code, that helps
-me improve. I'm currently building a task system based roughly around the method
-explained by
+to fork if someone's lazy; and if someone finds an exploit in my code, that
+helps me improve. I'm currently building a task system based roughly around the
+method explained by
 
 If you're considering getting into it, I recommend starting with
 [The Farmer Was Replaced](https://store.steampowered.com/app/2060160/The_Farmer_Was_Replaced/)
