@@ -56,8 +56,8 @@
 		const observer = new ResizeObserver(() => {
 			// ONLY WORKS IF GAP DEFINED AS PERCENT!!
 			gap = (parseFloat(getComputedStyle(pages)?.columnGap) * pages.offsetWidth) / 100;
-			spreadNum = posFromUrl();
 			pageWidth = pages.offsetWidth;
+			spreadNum = posFromUrl();
 		});
 		observer.observe(pages);
 
