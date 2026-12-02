@@ -19,10 +19,10 @@
 	} = $props();
 
 	//defaults for all pages, do not diverge without VERY good reason.
-	const gapPercent = 10;
+	const gapPercent = 7;
 	const topPad = 10;
-	const bottomPad = 20;
-	const outerPad = 11;
+	const bottomPad = 13;
+	const outerPad = 8;
 
 	let centerPercent = (100 - gapPercent - outerPad * 2) / 4 + outerPad;
 </script>
@@ -71,7 +71,7 @@
 	.pageNum {
 		bottom: calc(var(--bottomPad) * 2 / 3);
 	}
-	h5{
+	h5 {
 		text-transform: lowercase;
 		font-family: 'IM Fell English SC', 'IM Fell English', serif;
 		letter-spacing: 2px;
