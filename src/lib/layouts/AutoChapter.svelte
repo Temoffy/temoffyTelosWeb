@@ -40,18 +40,23 @@
 		replaceState(url, page.state);
 	}
 
+	function posFromUrl() {
+		const pos = page.url.searchParams.get('pos');
+		if (pos && pos === 'end') return getPageCount() - 1;
+		if (pos && /^\d+$/.test(pos)) return Math.round((Number(pos) / 100) * getPageCount());
+		return 0;
+	}
+
 	onMount(() => {
 		gap = (parseFloat(getComputedStyle(pages)?.columnGap) * pages.offsetWidth) / 100;
 		pageWidth = pages.offsetWidth;
 
-		let pos = page.url.searchParams.get('pos');
-		if (pos && pos === 'end') spreadNum = getPageCount() - 1;
-		else if (pos && /^\d+$/.test(pos))
-			spreadNum = Math.round((Number(pos) / 100) * getPageCount());
+		spreadNum = posFromUrl();
 
 		const observer = new ResizeObserver(() => {
 			// ONLY WORKS IF GAP DEFINED AS PERCENT!!
 			gap = (parseFloat(getComputedStyle(pages)?.columnGap) * pages.offsetWidth) / 100;
+			spreadNum = posFromUrl();
 			pageWidth = pages.offsetWidth;
 		});
 		observer.observe(pages);
