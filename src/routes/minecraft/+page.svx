@@ -93,21 +93,70 @@ deciding on a bulk food source.
 
 I similarly approve of the progression and material changes, like dropping stone
 tools altogether in favor of integrating copper properly and doubling iron
-crafting products if you use steel. But I hear there's been some more
-significant changes since I last played, so I'll hold off on farther comments
-there.
+crafting products if you use steel.
 
-Replacing redstone with copper was a similarly inspired move, freeing up an ore
-for other purposes, making it easier to get redstone components, and giving
-copper more uses in one fell swoop.
+Replacing redstone with copper was an inspired move, freeing up an ore for other
+purposes, making it easier to get redstone components, and giving copper more
+uses in one fell swoop.
 
 I didn't reach the endgame gear, but in principle I agree that having craftable
 enchants is greatly preferable to villager halls or random rolls. I'm not a fan
 of bringing in real world religious pluralism as flavortext; it throws me out of
 the game. I see the mythological references and connections in things like
-elytra and Icarus, or campfires and Prometheus, but then I find a Quran or
-Tanakh in a chest and it's used for a random enchanted book?
+elytra and Icarus or campfires and Prometheus in the achievements (a hardly
+diagetic mechanic); but then I find a Quran, Inferno, or Tanakh in a chest to
+use in a random enchanted book? Am I intended to wonder about the cannonicity of
+the real world in Matcha Flavored?
 
 But it's worth it, and that's without detailing all the tiny changes like
 disabling creeper spawning on the surface overworld, the beautiful new plant
-textures, making leather armor reasonable, and so much more.
+textures, making leather armor reasonable to make, and so much more.
+
+### My Matcha-Flavored Thanksgiving Experiment Server
+
+Over this thanksgiving I got a handful of people to participate in a MF-based
+server for vanilla clients, and have several notes for those interested in doing
+similarly.
+
+My recipe was as follows:
+
+Start with a base of Matcha Flavored, and add performance and auxiliary mods to
+preference, I added Simple Voice Chat, Distant Horizons (dialed down to 32
+chunks for beauty) and a discord link mod; these don't work for vanilla clients,
+but still allow them to work otherwise. Ledger is useful in case of grief.
+
+Then, tweak world generation with Geophilic, Streams Reflowing, Pufferfish Biome
+Dithering, and Formations Overworld. Keep loot compatibility in mind, I used a
+datapack called MatchaStructureLoot to help. I highly recommend these for any
+vanilla or vanilla plus world, though reduced structure rates may be preferable.
+I had Formations and Nullscape prepped, but we never left the overworld during
+the event.
+
+For further flavor add Sensible Stackables with stack size turned up to the
+vanilla limit of 99, Call Your Horse and it's suite of companion mods,
+Thoroughfabric's desire paths, Right Click Harvest, Treeharvester, No Feather
+Trample, Dynamic Torches, Weaker Spiderwebs, and No Hostiles Around Campfire.
+
+If you'd like, sprinkle in some Server Side Horror, Nether Portal Spread,
+Stonecutter Damage, Through the Lilypads Gently, Unloaded Activity, Better
+Hanging Signs, or whatever else! I added Sit! because I already forgot cushions
+were added.
+
+Enjoy!
+
+Amusing bits aside, I think it worked out rather well once we ironed out a few
+bugs, and will probably be using several of these going forward. As for those
+bugs' specifics:
+
+- Sensible Stackables works great in player's inventory, but any amounts over 64
+  visually displayed as stacks of 64 in chests unless the player also has
+  Sensible Stackables installed. I think it's still worth it, but will be trying
+  to find a bug-free alternate; and understand if that bothers someone too much.
+
+- Distributing the resource pack needed for Matcha Flavored caused some trouble
+  until we used the version named "+rp" (specifically marked as a Resource Pack,
+  shocking I know) and hosted it on (mcpacks.dev)[https://mcpacks.dev/].
+
+I wouldn't use Server Side Horror in a long-term server, and I'd turn down the
+player appearences, but for shorter term worlds it's a great way to add a spooky
+edge back to minecraft, like the first time you heard cave sounds.

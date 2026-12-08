@@ -70,3 +70,9 @@ rough out a ToC and throw together pages. Better to have bad than none.
 
 It's been a few weeks since the above, and I realize that I've been avoiding
 this project because the sorting and catagorization is intimidating.
+
+## 12/2/26:
+
+back and doing some margin changes alongside having URLs mark your location
+within a chapter and mobile compatibility. Fun times! Might do more, might jump
+to a simple godot game to learn the tooling.
