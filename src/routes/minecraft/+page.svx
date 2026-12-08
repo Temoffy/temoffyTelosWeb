@@ -116,18 +116,17 @@ textures, making leather armor reasonable to make, and so much more.
 
 Over this thanksgiving I got a handful of people to participate in a MF-based
 server for vanilla clients, and have several notes for those interested in doing
-similarly.
-
-My recipe was as follows:
+similarly. My recipe was as follows:
 
 Start with a base of Matcha Flavored, and add performance and auxiliary mods to
 preference, I added Simple Voice Chat, Distant Horizons (dialed down to 32
-chunks for beauty) and a discord link mod; these don't work for vanilla clients,
-but still allow them to work otherwise. Ledger is useful in case of grief.
+chunks for beauty); these don't work for vanilla clients, but still allow them
+to work otherwise. Ledger is useful in case of grief and and a discord link mod
+for communication and administration.
 
 Then, tweak world generation with Geophilic, Streams Reflowing, Pufferfish Biome
 Dithering, and Formations Overworld. Keep loot compatibility in mind, I used a
-datapack called MatchaStructureLoot to help. I highly recommend these for any
+datapack called Matcha Structure Loot to help. I highly recommend these for any
 vanilla or vanilla plus world, though reduced structure rates may be preferable.
 I had Formations and Nullscape prepped, but we never left the overworld during
 the event.
@@ -143,6 +142,8 @@ Hanging Signs, or whatever else! I added Sit! because I already forgot cushions
 were added.
 
 Enjoy!
+
+###
 
 Amusing bits aside, I think it worked out rather well once we ironed out a few
 bugs, and will probably be using several of these going forward. As for those
